@@ -1,7 +1,11 @@
 # tiny-checkers-01 — engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/1556301539-dot/tiny-checkers-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/1556301539-dot/tiny-checkers-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A compact English-draughts engine for the make.fun `tiny-checkers-01-run-20261201`
-bounty, written in pure Python 3.13 stdlib.
+bounty, written in pure Python 3.13 stdlib. See the bounty: https://make.fun/bounty/tiny-checkers-01-run-20261201
 
 ## Engine
 
@@ -14,9 +18,12 @@ bounty, written in pure Python 3.13 stdlib.
 - Deterministic: fixed node budget, no clock, no unseeded randomness, so a
   trial replays move-for-move
 
-`main.py` (3,789 bytes) is a zlib + base85 compressed payload with a one-line
-unpacker; the payload and the unpacker both count toward the 4,096-byte limit.
-The decompressed source is the engine above.
+`main.py` (3,086 bytes) is a makefun-compress/v1 LZMA stub: a one-line
+unpacker around a compressed copy of the readable source (`compact.py`,
+6,824 bytes, 215 lines, same 15,000-node engine). The stub and the payload
+both count toward the 4,096-byte limit. The decompressed source is the
+engine above. Trial-0 on the stub: Elo 1228 (7–12–5), wall ~210 s — within
+the engine's observed trial-0 range, source byte-identical so no regression.
 
 ## Post-opening revision (2026-12-01)
 
